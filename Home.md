@@ -6,11 +6,21 @@ I have worked professionally for one and half years, firstly with Accenture Serv
 
 These skills intrigued me and motivated me to pursue a career in web application development. I am taking this course to learn new skills to be a better web developer.
 
-This repository is mainly focussed on showcasing my knowledge and skills learned in the course of Web Development at Northeastern University with help of Assignments and Projects.
+Please refer the below points for some of the projects I have worked on:
+
+**1. Diabetic Patient Readmission Application**
+- Created algorithms using Java to predict Diabetic patient readmission after being discharged from the hospital by exploring a real-world dataset which presents ten years (1999 - 2008) of clinical care data at one hundred and thirty US Hospitals
+- This repository is mainly focussed on showcasing my knowledge and skills learned in the course of Web Development at Northeastern University with help of Assignments and Projects.
+
+**2. Media Licensing Lab**
+- Developed a web platform using Java Spring - MVC, Angular.js, and MySQL for artists to collaborate, share compositions with followers and get their creations copyrighted
+
 
 Heroku Web Application Link: [https://webdev-kotak-vishalsanjiv.herokuapp.com](https://webdev-kotak-vishalsanjiv.herokuapp.com)
 
 Course Website Link: [http://portal-cs5610online.rhcloud.com/#/](http://portal-cs5610online.rhcloud.com/#/)
+
+Assignment 1 Link: [Setting up Development Environment](https://docs.google.com/document/d/1rxZnIRpwCzqQVJwMm7HLfKHvXiI_GLpcfBjm0ymmWXI/edit)
 
 
 
